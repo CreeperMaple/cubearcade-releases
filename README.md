@@ -1,6 +1,6 @@
 # Cube Arcade
 
-基岩版的開房連線與玩家社群平台，提供 Windows 和 Android 版；iPhone、iPad 可以把網站加入主畫面使用。
+Minecraft 基岩版、Java 版的開房連線與玩家社群平台，提供 Windows 和 Android 版；iPhone、iPad 可以把網站加入主畫面使用。
 
 網站：<https://cubearcade.net>
 
@@ -50,6 +50,8 @@ Cube Arcade 是個人開發的免費程式，目前還沒有購買程式碼簽�
 
 ## 支援
 
-- 開房和加入房間支援 Windows 版和 Android 版的基岩版。
+- 基岩版：Windows 版和 Android 版都可以開房、加入房間；基岩版也能加入 Java 版的房間。
+- Java 版：用 Windows 版開房、加入房間。
+- 主機（PlayStation、Switch、Xbox）：透過同一個 Wi-Fi 的手機或電腦開房、加入房間。
 - iPhone、iPad 可以把網站加入主畫面使用，可以加入房間，但不能開房。
 - 問題回報或下架申請：cubearcade.support@gmail.com
