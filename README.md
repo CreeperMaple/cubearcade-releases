@@ -1,3 +1,5 @@
+**繁體中文** | [English](README.en.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Português](README.pt-BR.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Русский](README.ru.md) | [Bahasa Indonesia](README.id.md) | [ไทย](README.th.md) | [Tiếng Việt](README.vi.md)
+
 # Cube Arcade
 
 Minecraft 基岩版、Java 版的開房連線與玩家社群平台，提供 Windows 和 Android 版；iPhone、iPad 可以把網站加入主畫面使用。
